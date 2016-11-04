@@ -5,7 +5,7 @@ Code generation is implemented using T4 and unlike tools like LightSwitch and Ap
 Since not everything can be generated, framework will only generate code when you need it and therefore gives you lot of flexibility. In a nutshell, instead of writing hundreds lines of code you simply annotate your model with attributes where it's suitable.
 
 In this example we will go through common scenarios you find in enterprise systems:
-- Simplified DDD with REST in mind
+- [Simplified DDD with REST in mind](https://github.com/amelmusic/REST-Framework-AdventureWorks/wiki/Simplified-DDD-with-REST-in-mind)
 - Plugin style architecture
 - Simple codetables
 - Classic CRUD services
