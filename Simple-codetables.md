@@ -1,4 +1,4 @@
-Let's take for example that we need to create Departments API from AdventureWorks database with filters enabled on field **name** (starts with and equal), **groupName** (equal and list of groups) and of course we need to be able to paginate and sort data since we can for example have 1000 departments.
+Let's take for example, that we need to create Departments API from AdventureWorks database with filters enabled on field **name** (starts with and equal), **groupName** (equal and list of groups) and of course we need to be able to paginate and sort data since we can for example have 1000 departments.
 Based on architecture described before, in order to implement this functionality we need few things:
 * Model or DTO if you will Department and DepartmentSearchObject which will enable us to filter departments
 * Interface IDepartmentService because we need possibility to change implementations or extend it with plugins
@@ -169,4 +169,4 @@ How did T4 know how to generate REST service? Well, our IDepartmentService has m
         [DefaultMethodBehaviour(BehaviourEnum.Get)]
         PagedResult<TEntity> GetPage(TSearchObject search);
 ```
-If you run application http://localhost:34515/swagger/ui/index#/departments, you will see our departmens service implemented.
+If you run [application](http://localhost:34515/swagger/ui/index#/departments), you will see our departmens service implemented.
