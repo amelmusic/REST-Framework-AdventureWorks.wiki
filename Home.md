@@ -1,5 +1,5 @@
 # REST-Framework
-### Aim of this framework is to provide patterns and practices backed up by T4 in order to simplify development. It is designed in a way to include best practices out-of-the-box and at the same time speed up development by automating code generation.
+### Aim of this framework is to provide patterns and practices backed up by T4 and PostSharp in order to simplify development. It is designed in a way to include best practices out-of-the-box and at the same time speed up development by automating code generation.
 
 Code generation is implemented using T4 and unlike tools like LightSwitch and Apex which are very hard to extend, this framework provides you with T4 scripts that you can change/extend any way you like. 
 Since not everything can be generated, framework will only generate code when you need it and therefore gives you lot of flexibility. In a nutshell, instead of writing hundreds lines of code you simply annotate your model with attributes where it's suitable.
