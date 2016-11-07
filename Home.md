@@ -7,9 +7,9 @@ Since not everything can be generated, framework will only generate code when yo
 In this example we will go through common scenarios you find in enterprise systems:
 - [Simplified DDD with REST in mind](https://github.com/amelmusic/REST-Framework-AdventureWorks/wiki/Simplified-DDD-with-REST-in-mind)
 - Plugin style architecture
-- Simple codetables
-- Classic CRUD services
-- Communication between components
-- Workflows
+- [Simple codetables](https://github.com/amelmusic/REST-Framework-AdventureWorks/wiki/Simple-codetables)
+- [Classic CRUD services](https://github.com/amelmusic/REST-Framework-AdventureWorks/wiki/Classic-CRUD-services)
+- [Subresources and aggregations](https://github.com/amelmusic/REST-Framework-AdventureWorks/wiki/Subresources-and-aggregations)
+- [State machines](https://github.com/amelmusic/REST-Framework-AdventureWorks/wiki/State-machines)
 - REST API
 - Security
